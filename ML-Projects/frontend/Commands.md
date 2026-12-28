@@ -99,7 +99,7 @@ github->EC2->IAM->ECR->ECS
     awsaccesskey
     awssceatekey
 
-    # task defination
+    # task definations
     how to run the container
     http://http://13.234.110.18:8000/docs 
 
