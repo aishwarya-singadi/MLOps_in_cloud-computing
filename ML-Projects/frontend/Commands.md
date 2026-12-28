@@ -54,8 +54,59 @@ http://localhost:8000/docs-to get Swagger UI
 
      # cloud service models:
       
-         
+  
+  > deploying  static website on EC2   
+   # updated the server
+   sudo apt update
+   # instaling the nginx(web server)
+   sudo apt install nginx
+   # start nginx 
+   sudo Systemctl start nginx
+   sudo Systemctl enable nginx
+   # create index.html file
+   nano index.html
+   cltr+x
+   y,enter
+   #
+   sudo  MV index.html/var/www/html 
+
+   # FLOW
+github->EC2->IAM->ECR->ECS
+  
+  EC2->click on-LAUNCH instance->name of the machine->select OS->Ubantu->instance(free tier eligible)->t3        ->click on the server and connect->coonect(in black color)->
+  sudo apt update
+  git clone url
+
+  # steps to install docker on EC2
+   sudo apt install docker.io
+   sudo usermode -aG docker $USER
+
+ # Create ECR repo
+    view push commands
+    In order to push the image to ECR we need aws clI
+    in google type::install aws cli
+    curl "https://awscli.amazonaws.com/aws
+    ->sudo apt install unzip
+
+    remaining two commands
+    go to IAM
+    create user in iam
+    give the policiyes
+    create access key
+
+
+    -> aws configure
+    awsaccesskey
+    awssceatekey
+
+    # task defination
+    how to run the container
+    http://http://13.234.110.18:8000/docs 
 
 
 
+
+
+
+        
 
