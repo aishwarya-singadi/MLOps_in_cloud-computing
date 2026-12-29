@@ -99,9 +99,51 @@ github->EC2->IAM->ECR->ECS
     awsaccesskey
     awssceatekey
 
-    # task definations
+    # task defination
     how to run the container
     http://http://13.234.110.18:8000/docs 
+
+
+# Amazon EC2( Elastic compute cloud)
+> def:
+   Amazon EC2 is a web service that provides reziable compute capacity(virtual servers)in the cloud
+
+# AWSIAM (Identity and Access Management)
+  . defination:
+    AWS IAM helps you security control access to AWS servicess and resourcess
+
+# Virtual Machine                       # Container
+ uses virtualization                     uses Containerization
+ 
+ # Amazon ECR (Elastic Container Registry)
+ what is ECR ?
+ - it is a fully managed Docker container image registry provided by AWS
+  - It allows us t0 store,manage and retrive Docker imahes securly
+ - think of ECR as Docker HUB ,but intigrated with AWS
+
+ # Amazon ECS (Elastic Container Service)
+ What is ECS ?
+ - it is a fully managed container orchestration service provided by AWS.
+  
+# why we need  ECS
+ . Run your Docker containers
+ . keep your application running
+ . Restart failed containers
+ . scale the number of containers
+ . Manage application deployment
+ . Management application deployment
+
+ # imp terms 
+ cluster - logical grouping of ECS servicess and tasks
+ Service - Maintains the desired number of running tasks 
+ Task - A running instance of a task defination
+ Task Defination - Blueprint for running containers
+ containers - yourn docker application
+ launch type - how the task gets computers capacity,such as Farget
+
+ 
+
+
 
 
 
